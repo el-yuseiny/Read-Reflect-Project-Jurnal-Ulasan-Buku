@@ -158,5 +158,3 @@ Biar program berjalan lancar dan data tetap konsisten:
 - README.md / .txt   : Berkas panduan penggunaan ini
 - Laporan Project    : Laporan UAS (PDF / Word)
 ```[cite: 2, 3, 4, 5, 6, 7, 10]
-
-Kamu bisa menyimpan teks di atas sebagai `README.md` (agar langsung tampil di halaman repo GitHub) atau `README.txt` sesuai kebutuhan folder pengumpulanmu[cite: 8, 9, 10].
