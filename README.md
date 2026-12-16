@@ -1,10 +1,11 @@
 READ & REFLECT — PROJECT JURNAL ULASAN BUKU
+
 Struktur Data - UAS Semester Ganjil 2026/2027
 
-Nama    : Moh. Ali Fikri Al-Husaini
-NIM     : 250605110211
-Kelas   : B
-Judul   : Read & Reflect: Project Jurnal Ulasan Buku
+- Nama    : Moh. Ali Fikri Al-Husaini
+- NIM     : 250605110211
+- Kelas   : B
+- Judul   : Read & Reflect: Project Jurnal Ulasan Buku
           Berbasis Singly Linked List, Binary Search Tree,
           dan Insertion Sort
 
