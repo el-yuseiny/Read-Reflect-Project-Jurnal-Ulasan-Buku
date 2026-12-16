@@ -1,5 +1,5 @@
 READ & REFLECT — PROJECT JURNAL ULASAN BUKU
-  Struktur Data - UAS Semester Ganjil 2026/2027
+Struktur Data - UAS Semester Ganjil 2026/2027
 
 Nama    : Moh. Ali Fikri Al-Husaini
 NIM     : 250605110211
